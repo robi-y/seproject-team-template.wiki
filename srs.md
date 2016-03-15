@@ -1,9 +1,11 @@
 # SRS - Software Requirements Specification
 
-### SRS Document: 
-[link](http://jce-il.github.io/se-class/project/se-proj03-srs-template.docx)
-
 ### Prototype & Risk Status 
+
+###  [[SRS-Review-Summary]]
+
+## SRS External Document: 
+[link](http://jce-il.github.io/se-class/project/se-proj03-srs-template.docx)
 
 ## Introduction
 ### Goal
@@ -30,5 +32,3 @@
 ## User Interface Prototype
 
 ## Requirements Table (optional)
-
-## [[SRS-Review-Summary]]

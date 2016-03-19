@@ -1,10 +1,15 @@
 # SDS - Software Design Specification
 
-## Document Goals
+## Introduction Document Goals
 
-### Main Product Features
+### Main Product Features & Capabilities
 
-## UML Diagrams
+## Related Documentation
+- [Risk Management](./inception#risk-management)
+- [[user manual]]
+- [[SDS Review Summary]]
+
+## UML Modeling
 
 ### Deployment Diagrams
 
@@ -16,9 +21,4 @@
 
 ### Non-functional Requirements
 
-### Initial Test Plan
-
-## Related Documentation
-- [Risk Management](./inception#risk-management)
-- [[user manual]]
-- [[SDS Review Summary]]
+### Initial Test Plan (optional)

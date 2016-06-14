@@ -31,5 +31,8 @@ We use a hybrid of waterfall and Scrum processes, but this is only because the c
 
 ![Deployment Diagram](http://agilemodeling.com/images/models/freeForm.JPG)
 
+### Testing Strategy
+
+e.g., we will write a manual acceptance test script for every major use case and automated unit test for core functionality.
 
 

@@ -27,7 +27,7 @@ We are 4 man and 1 woman, our age range is 28, Linus do not use Mac...
 0. C
 
 ## Team Communication
-We discuss development at our [gitter channel](https://gitter.im/jce-il/se-class/2016b)
+We discuss development at our [gitter channel](https://gitter.im/jce-il/project/repo)
 
 Please post suggestions and bug report as issues. You can also use the tag 'ourproject' at stackoverflow...
 

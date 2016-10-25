@@ -33,6 +33,6 @@ We use a hybrid of waterfall and Scrum processes, but this is only because the c
 
 ### Testing Strategy
 
-e.g., we will write a manual acceptance test script for every major use case and automated unit test for core functionality.
+e.g., we will write a manual acceptance test script for every major use case and automated unit tests for core functionality.
 
 

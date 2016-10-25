@@ -4,8 +4,8 @@
 
 ###  [[SRS-Review-Summary]]
 
-## SRS External Document: 
-[link](http://jce-il.github.io/se-class/project/se-proj03-srs-template.docx)
+## Optional: SRS External Document: 
+[link](./se-proj03-srs-template.docx)
 
 ## Introduction
 ### Goal
